@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: #cbcbcb;
+    display: flex;
+    justify-content: center;
+
+}
+
+#container {
+    width: 1080px;
+    background-color: cadetblue;
+}
+
+header {
+    background-color: #eeeeee;
+    border-radius: 16px 16px 0 0;
+    margin-top: 24px;
+    padding: 16px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav>ul {
+    display: flex;
+    list-style-type: none;
+
+}
+
+nav>ul>li {
+    margin: 0 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0f0f0f;
+    font-size: 0.8rem;
+}
+
+.menu:hover {
+    color: #36b864;
+}
+.botao{
+    background-color: #36b864;
+    border-radius: 4px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+}
+.botao:hover{
+    color: #36b864;
+    background-color: #000000;
+}
+.principal{
+    background-image: url(../Imagens/principal.png);
+    height: 439px;
+    padding: 100px 100px;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.principal > h5, .principal > h1, .principal > p {
+    margin-bottom: 16px;
+    width: 50%;
+}
+.principal h1{
+    font-size: 2.4rem;
+
+}
+.principal p {
+    color: #ffffff;
+    font-size: 0.8rem;
+    margin-bottom: 30px;
+
+}
+.botao2{
+    background-color: #36b86400;
+    border-radius: 4px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    border: solid 1px black;
+    font-weight: bold;
+    
+}
+.botao2:hover{
+    background-color:#000000;
+    color: #fffffff9;
+}
+.espacamento-botoes{
+    margin-right: 20px;
+}
+#hero-2{
+    background-color: #ffffff;
+    padding: 110px 100px;
+}
+.titulos{
+    display: flex;
+    background-color: #ffffff;
+    border-bottom: solid 2px #5b5b5b;
+    padding-bottom: 48px;
+}
+.titulos p{
+    font-size: 0.8rem;
+    margin-top: 16px;
+}
+.cards-servicos{
+    background-color: #ffffff;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+.cards-servicos article h4{
+    padding: 10px 0;
+    font-size: 1.2rem;
+
+}
+.cards-servicos article p{
+    color: #5b5b5b;
+    font-size: 0.8rem;
+    padding-bottom: 10px;
+}
+.cards-servicos article{
+    width: 278px;
+    
+}
+.material-symbols-outlined {
+    font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24}
+.hero3{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+   background-color: #fff;
+   padding-top: 30px;
+}
+.hero3 p{
+    font-size: 8px;
+    text-align:justify
+
+}  
+.hero3>a{
+    margin-top: 20px;
+    padding: 30px;
+}
+.textos{
+    padding: 20px;
+    background-color: #fff;
+    width: 50%;
+    height: 270px;
+    
+}
+.textos > h2 {
+    padding:  20px 20px 20px 0;
+}
+
+footer section{
+    display: flex;
+    justify-content: space-between;  
+    padding-bottom: 32px;
+    border-bottom: solid 2px #cbcbcb;
+}
+
+.baixo{
+    margin-bottom: 50px;
+}
+
+footer{
+    padding: 80px 100px 16px 100px;
+    background-color: #1f1f1f;
+    color: #eeeeee;
+    border-radius: 0 0 16px 16px;
+    margin-bottom: 24px;
+}
+
+footer section p{
+    font-size: 0.8rem;
+    padding: 24px 0;
+}
+.texto-footer{
+    width: 250px;
+}
+footer section div ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100px;
+}
+footer h5{
+    margin-bottom: 24px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.copy{
+    font-size: 0.6rem;
+    text-align: center;
+    padding: 16px 0 24px 0;
+}
+.newsletter{
+    display: flex;
+    flex-direction: column;
+
+}
+.newsletter a {
+    width: 120px;
+    text-align: center;
+}
+.newsletter input{
+    color: #fff;
+    padding: 16px;
+    background-color: #1f1f1f;
+    border: solid 1px #f5f5f5;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
